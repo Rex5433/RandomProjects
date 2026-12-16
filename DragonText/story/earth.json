@@ -1,29 +1,77 @@
-const earth = {
-  dream: ["The old watchtower", "Grandfather’s tale",
+{
+  "dream": [
+    "The old watchtower",
+    "Grandfather’s tale",
     "“One wish, little one. Anything you like.” Grandfather unfolds a book of five loose pages. “That frightened the kings so much they gave each page to a different dragon.” A bell jolts you awake.",
-    {"Answer the bell":"prince"}],
-  prince: ["The lower ward", "The prince returns",
+    {
+      "Answer the bell": "prince"
+    }
+  ],
+  "prince": [
+    "The lower ward",
+    "The prince returns",
     "“We laid siege to an empty mountain,” the prince tells the soldiers. “There was only a dragon. It spent the whole night shielding something beneath its wings.” You remember the book.",
-    {"Leave at dawn":"trail", "Stay on duty":"stay"}],
-  stay: ["The old watchtower", "Another quiet winter",
+    {
+      "Leave at dawn": "trail",
+      "Stay on duty": "stay"
+    }
+  ],
+  "stay": [
+    "The old watchtower",
+    "Another quiet winter",
     "You take the next watch. Years later, a child asks why the mountain glows at night. You sit down beside her and begin Grandfather’s tale.",
-    {"Play again":"start"}],
-  trail: ["Copper Pass", "The last mile",
+    {
+      "Play again": "start"
+    }
+  ],
+  "trail": [
+    "Copper Pass",
+    "The last mile",
     "You slip out with your broadsword, three potions and a damage booster. At the old toll stone, three sets of tiny footprints turn uphill. Your legs ache.",
-    {"Rest by the stone":"rest", "Press on":"rush"}],
-  rest: ["Copper Pass", "A tin bell",
+    {
+      "Rest by the stone": "rest",
+      "Press on": "rush"
+    }
+  ],
+  "rest": [
+    "Copper Pass",
+    "A tin bell",
     "While you rest, you hear three goblins arguing over who gets to ring the ambush bell. By the time they agree, you’ve slipped past them.",
-    {"Enter the cave":"dragon"}],
-  rush: ["Copper Pass", "An ambush",
+    {
+      "Enter the cave": "dragon"
+    }
+  ],
+  "rush": [
+    "Copper Pass",
+    "An ambush",
     "You trip over a bell cord. Three goblins tumble out of a cart and chase you up the scree. You reach the cave bruised and short of breath. You lose 35 HP.",
-    {"Enter the cave":"dragon"}],
-  dragon: ["The root vault", "Earth Dragon",
+    {
+      "Enter the cave": "dragon"
+    }
+  ],
+  "dragon": [
+    "The root vault",
+    "Earth Dragon",
     "“Who dares enter my lair?” Roots lift from the floor like fingers. Beneath them glows a single sheet of paper. “Ah, another soldier who thinks a wish comes free.”",
-    {"Draw broadsword":"fight"}],
-  lost: ["The root vault", "The mountain goes dark",
+    {
+      "Draw broadsword": "fight"
+    }
+  ],
+  "lost": [
+    "The root vault",
+    "The mountain goes dark",
     "The last thing you hear is the little tin bell.",
-    {"Retry battle":"retry","Start over":"start"}],
-  won: ["Chapter I complete", "The first page",
+    {
+      "Retry battle": "retry",
+      "Start over": "start"
+    }
+  ],
+  "won": [
+    "Chapter I complete",
+    "The first page",
     "The dragon folds its wings. In your hands the page glows, and a river of blue ink traces a path to the coast. Somewhere far below, the tide begins to turn. The Water Dragon awaits in the next chapter.",
-    {"Play again":"start"}]
-};
+    {
+      "Play again": "start"
+    }
+  ]
+}
